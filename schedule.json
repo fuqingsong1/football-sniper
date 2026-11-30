@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 04:44:08 (北京时间)",
+  "updated": "2026-11-30 10:16:21 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -24,7 +24,7 @@
     }
   ],
   "standings": {
-    "updated": "2026-11-29 20:44",
+    "updated": "2026-11-30 02:16",
     "leagues": {
       "英超": [
         {
@@ -249,13 +249,22 @@
           "rank": 5,
           "team": "皇家社会",
           "pts": 22,
-          "gp": 13,
+          "gp": 14,
           "prev_rank": 11,
-          "score": 1.175,
+          "score": 1.134,
           "logo": "logos/89.png"
         },
         {
           "rank": 6,
+          "team": "塞维利亚",
+          "pts": 22,
+          "gp": 14,
+          "prev_rank": 15,
+          "score": 1.11,
+          "logo": "logos/243.png"
+        },
+        {
+          "rank": 7,
           "team": "桑坦德竞技",
           "pts": 20,
           "gp": 14,
@@ -264,22 +273,13 @@
           "logo": "logos/87.png"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "毕尔巴鄂竞技",
           "pts": 19,
           "gp": 13,
           "prev_rank": 12,
           "score": 1.059,
           "logo": "logos/93.png"
-        },
-        {
-          "rank": 8,
-          "team": "塞维利亚",
-          "pts": 19,
-          "gp": 13,
-          "prev_rank": 15,
-          "score": 1.042,
-          "logo": "logos/243.png"
         },
         {
           "rank": 9,
@@ -584,21 +584,21 @@
         },
         {
           "rank": 4,
+          "team": "科莫",
+          "pts": 29,
+          "gp": 13,
+          "prev_rank": 4,
+          "score": 1.636,
+          "logo": "logos/2572.png"
+        },
+        {
+          "rank": 5,
           "team": "AC米兰",
           "pts": 27,
           "gp": 12,
           "prev_rank": 5,
           "score": 1.614,
           "logo": "logos/103.png"
-        },
-        {
-          "rank": 5,
-          "team": "科莫",
-          "pts": 26,
-          "gp": 12,
-          "prev_rank": 4,
-          "score": 1.586,
-          "logo": "logos/2572.png"
         },
         {
           "rank": 6,
@@ -613,9 +613,9 @@
           "rank": 7,
           "team": "尤文图斯",
           "pts": 21,
-          "gp": 12,
+          "gp": 13,
           "prev_rank": 6,
-          "score": 1.383,
+          "score": 1.334,
           "logo": "logos/111.png"
         },
         {
@@ -786,28 +786,28 @@
           "rank": 6,
           "team": "里昂",
           "pts": 20,
-          "gp": 11,
+          "gp": 12,
           "prev_rank": 4,
-          "score": 1.38,
+          "score": 1.329,
           "logo": "logos/167.png"
         },
         {
           "rank": 7,
+          "team": "摩纳哥",
+          "pts": 20,
+          "gp": 12,
+          "prev_rank": 7,
+          "score": 1.27,
+          "logo": "logos/174.png"
+        },
+        {
+          "rank": 8,
           "team": "尼斯",
           "pts": 20,
           "gp": 12,
           "prev_rank": 16,
           "score": 1.054,
           "logo": "logos/2502.png"
-        },
-        {
-          "rank": 8,
-          "team": "摩纳哥",
-          "pts": 17,
-          "gp": 11,
-          "prev_rank": 7,
-          "score": 1.204,
-          "logo": "logos/174.png"
         },
         {
           "rank": 9,
