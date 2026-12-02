@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 00:44:18 (北京时间)",
+  "updated": "2026-12-02 22:11:04 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -13,18 +13,38 @@
       "home_logo": "logos/364.png",
       "away_logo": "logos/366.png",
       "team_logo": "logos/364.png",
-      "prob": 0.745,
+      "prob": 0.755,
       "start": "2026-12-02T19:30:00+00:00",
       "rank_gap": 15,
       "rank_pair": "3 vs 18",
       "rank_ratio": 6.0,
-      "discount": null,
-      "position_pct": null,
-      "limit_price": null
+      "discount": 0.8,
+      "position_pct": 0.09,
+      "limit_price": 0.6
+    },
+    {
+      "league": "德甲",
+      "title": "FC Bayern München vs. SC Paderborn 07",
+      "title_zh": "拜仁慕尼黑 vs 帕德博恩",
+      "team": "FC Bayern München",
+      "team_zh": "拜仁慕尼黑",
+      "home_zh": "拜仁慕尼黑",
+      "away_zh": "帕德博恩",
+      "home_logo": "logos/132.png",
+      "away_logo": "logos/3307.png",
+      "team_logo": "logos/132.png",
+      "prob": 0.835,
+      "start": "2026-12-04T19:30:00+00:00",
+      "rank_gap": 11,
+      "rank_pair": "2 vs 13",
+      "rank_ratio": 6.5,
+      "discount": 0.85,
+      "position_pct": 0.1,
+      "limit_price": 0.7
     }
   ],
   "standings": {
-    "updated": "2026-12-01 16:44",
+    "updated": "2026-12-02 14:10",
     "leagues": {
       "英超": [
         {
@@ -146,6 +166,15 @@
         },
         {
           "rank": 14,
+          "team": "考文垂",
+          "pts": 15,
+          "gp": 13,
+          "prev_rank": null,
+          "score": 0.857,
+          "logo": "logos/388.png"
+        },
+        {
+          "rank": 15,
           "team": "诺丁汉森林",
           "pts": 12,
           "gp": 12,
@@ -154,21 +183,12 @@
           "logo": "logos/393.png"
         },
         {
-          "rank": 15,
-          "team": "考文垂",
-          "pts": 12,
-          "gp": 12,
-          "prev_rank": null,
-          "score": 0.778,
-          "logo": "logos/388.png"
-        },
-        {
           "rank": 16,
           "team": "伊普斯维奇",
           "pts": 12,
-          "gp": 12,
+          "gp": 13,
           "prev_rank": null,
-          "score": 0.778,
+          "score": 0.75,
           "logo": "logos/373.png"
         },
         {
