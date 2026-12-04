@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 00:42:20 (北京时间)",
+  "updated": "2026-12-04 17:02:12 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -13,14 +13,14 @@
       "home_logo": "logos/132.png",
       "away_logo": "logos/3307.png",
       "team_logo": "logos/132.png",
-      "prob": 0.845,
+      "prob": 0.855,
       "start": "2026-12-04T19:30:00+00:00",
       "rank_gap": 11,
       "rank_pair": "2 vs 13",
       "rank_ratio": 6.5,
-      "discount": 0.85,
-      "position_pct": 0.1,
-      "limit_price": 0.71
+      "discount": 0.9,
+      "position_pct": 0.11,
+      "limit_price": 0.76
     },
     {
       "league": "德甲",
@@ -43,6 +43,26 @@
       "limit_price": 0.6
     },
     {
+      "league": "英超",
+      "title": "AFC Bournemouth vs. Hull City AFC",
+      "title_zh": "伯恩茅斯 vs 赫尔城",
+      "team": "AFC Bournemouth",
+      "team_zh": "伯恩茅斯",
+      "home_zh": "伯恩茅斯",
+      "away_zh": "赫尔城",
+      "home_logo": "logos/349.png",
+      "away_logo": "logos/306.png",
+      "team_logo": "logos/349.png",
+      "prob": 0.705,
+      "start": "2026-12-05T15:00:00+00:00",
+      "rank_gap": 7,
+      "rank_pair": "5 vs 12",
+      "rank_ratio": 2.4,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
+    },
+    {
       "league": "法甲",
       "title": "Racing Club de Lens vs. Le Havre AC",
       "title_zh": "Racing Club de 朗斯 vs 勒阿弗尔",
@@ -53,7 +73,7 @@
       "home_logo": "logos/175.png",
       "away_logo": "logos/3236.png",
       "team_logo": "logos/175.png",
-      "prob": 0.725,
+      "prob": 0.735,
       "start": "2026-12-05T19:45:00+00:00",
       "rank_gap": 9,
       "rank_pair": "9 vs 18",
@@ -121,10 +141,30 @@
       "discount": 0.9,
       "position_pct": 0.11,
       "limit_price": 0.76
+    },
+    {
+      "league": "意甲",
+      "title": "AC Milan vs. Parma Calcio 1913",
+      "title_zh": "AC米兰 vs 帕尔马",
+      "team": "AC Milan",
+      "team_zh": "AC米兰",
+      "home_zh": "AC米兰",
+      "away_zh": "帕尔马",
+      "home_logo": "logos/103.png",
+      "away_logo": "logos/115.png",
+      "team_logo": "logos/103.png",
+      "prob": 0.805,
+      "start": "2026-12-06T19:45:00+00:00",
+      "rank_gap": 15,
+      "rank_pair": "4 vs 19",
+      "rank_ratio": 4.8,
+      "discount": 0.85,
+      "position_pct": 0.1,
+      "limit_price": 0.68
     }
   ],
   "standings": {
-    "updated": "2026-12-03 16:42",
+    "updated": "2026-12-04 09:02",
     "leagues": {
       "英超": [
         {
@@ -211,10 +251,10 @@
         {
           "rank": 10,
           "team": "热刺",
-          "pts": 18,
-          "gp": 12,
+          "pts": 19,
+          "gp": 13,
           "prev_rank": 17,
-          "score": 1.026,
+          "score": 1.025,
           "logo": "logos/367.png"
         },
         {
@@ -264,21 +304,21 @@
         },
         {
           "rank": 16,
+          "team": "富勒姆",
+          "pts": 12,
+          "gp": 13,
+          "prev_rank": 11,
+          "score": 0.868,
+          "logo": "logos/370.png"
+        },
+        {
+          "rank": 17,
           "team": "伊普斯维奇",
           "pts": 12,
           "gp": 13,
           "prev_rank": null,
           "score": 0.75,
           "logo": "logos/373.png"
-        },
-        {
-          "rank": 17,
-          "team": "富勒姆",
-          "pts": 11,
-          "gp": 12,
-          "prev_rank": 11,
-          "score": 0.864,
-          "logo": "logos/370.png"
         },
         {
           "rank": 18,
