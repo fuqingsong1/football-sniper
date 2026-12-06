@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 08:18:40 (北京时间)",
+  "updated": "2026-12-06 15:52:37 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -13,18 +13,18 @@
       "home_logo": "logos/103.png",
       "away_logo": "logos/115.png",
       "team_logo": "logos/103.png",
-      "prob": 0.795,
+      "prob": 0.785,
       "start": "2026-12-06T19:45:00+00:00",
       "rank_gap": 15,
       "rank_pair": "4 vs 19",
       "rank_ratio": 4.8,
       "discount": 0.8,
       "position_pct": 0.09,
-      "limit_price": 0.63
+      "limit_price": 0.62
     }
   ],
   "standings": {
-    "updated": "2026-12-06 00:18",
+    "updated": "2026-12-06 07:52",
     "leagues": {
       "英超": [
         {
