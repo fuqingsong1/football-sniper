@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07 22:36:52 (北京时间)",
+  "updated": "2026-12-08 11:51:00 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [],
   "standings": {
-    "updated": "2026-12-07 14:36",
+    "updated": "2026-12-08 03:51",
     "leagues": {
       "英超": [
         {
@@ -227,10 +227,10 @@
         {
           "rank": 5,
           "team": "塞维利亚",
-          "pts": 22,
-          "gp": 14,
+          "pts": 25,
+          "gp": 15,
           "prev_rank": 15,
-          "score": 1.11,
+          "score": 1.173,
           "logo": "logos/243.png"
         },
         {
@@ -363,9 +363,9 @@
           "rank": 20,
           "team": "马拉加",
           "pts": 5,
-          "gp": 14,
+          "gp": 15,
           "prev_rank": null,
-          "score": 0.483,
+          "score": 0.467,
           "logo": "logos/99.png"
         }
       ],
@@ -637,9 +637,9 @@
           "rank": 12,
           "team": "卡利亚里",
           "pts": 16,
-          "gp": 13,
+          "gp": 14,
           "prev_rank": 14,
-          "score": 0.935,
+          "score": 0.903,
           "logo": "logos/2925.png"
         },
         {
@@ -671,21 +671,21 @@
         },
         {
           "rank": 16,
-          "team": "萨索洛",
-          "pts": 9,
-          "gp": 13,
-          "prev_rank": 11,
-          "score": 0.736,
-          "logo": "logos/3997.png"
+          "team": "佛罗伦萨",
+          "pts": 12,
+          "gp": 14,
+          "prev_rank": 15,
+          "score": 0.757,
+          "logo": "logos/109.png"
         },
         {
           "rank": 17,
-          "team": "佛罗伦萨",
-          "pts": 9,
-          "gp": 13,
-          "prev_rank": 15,
-          "score": 0.677,
-          "logo": "logos/109.png"
+          "team": "威尼斯",
+          "pts": 10,
+          "gp": 14,
+          "prev_rank": null,
+          "score": 0.655,
+          "logo": "logos/17530.png"
         },
         {
           "rank": 18,
@@ -698,21 +698,21 @@
         },
         {
           "rank": 19,
+          "team": "萨索洛",
+          "pts": 9,
+          "gp": 14,
+          "prev_rank": 11,
+          "score": 0.711,
+          "logo": "logos/3997.png"
+        },
+        {
+          "rank": 20,
           "team": "帕尔马",
           "pts": 8,
           "gp": 14,
           "prev_rank": 12,
           "score": 0.643,
           "logo": "logos/115.png"
-        },
-        {
-          "rank": 20,
-          "team": "威尼斯",
-          "pts": 7,
-          "gp": 13,
-          "prev_rank": null,
-          "score": 0.571,
-          "logo": "logos/17530.png"
         }
       ],
       "法甲": [
