@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 11:53:44 (北京时间)",
+  "updated": "2026-12-11 02:59:26 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -24,27 +24,47 @@
     },
     {
       "league": "西甲",
-      "title": "Real Betis Balompié vs. Real Racing Club",
-      "title_zh": "皇家贝蒂斯 vs 桑坦德竞技",
-      "team": "Real Betis Balompié",
-      "team_zh": "皇家贝蒂斯",
-      "home_zh": "皇家贝蒂斯",
-      "away_zh": "桑坦德竞技",
-      "home_logo": "logos/244.png",
-      "away_logo": "logos/87.png",
-      "team_logo": "logos/244.png",
-      "prob": 0.705,
-      "start": "2026-12-12T20:00:00+00:00",
-      "rank_gap": 6,
-      "rank_pair": "4 vs 10",
-      "rank_ratio": 2.5,
+      "title": "Club Atlético de Madrid vs. Valencia CF",
+      "title_zh": "马德里竞技 vs 瓦伦西亚",
+      "team": "Club Atlético de Madrid",
+      "team_zh": "马德里竞技",
+      "home_zh": "马德里竞技",
+      "away_zh": "瓦伦西亚",
+      "home_logo": "logos/1068.png",
+      "away_logo": "logos/94.png",
+      "team_logo": "logos/1068.png",
+      "prob": 0.735,
+      "start": "2026-12-13T13:00:00+00:00",
+      "rank_gap": 12,
+      "rank_pair": "3 vs 15",
+      "rank_ratio": 5.0,
       "discount": null,
       "position_pct": null,
       "limit_price": null
+    },
+    {
+      "league": "意甲",
+      "title": "FC Internazionale Milano vs. Torino FC",
+      "title_zh": "国际米兰 vs 都灵",
+      "team": "FC Internazionale Milano",
+      "team_zh": "国际米兰",
+      "home_zh": "国际米兰",
+      "away_zh": "都灵",
+      "home_logo": "logos/110.png",
+      "away_logo": "logos/239.png",
+      "team_logo": "logos/110.png",
+      "prob": 0.785,
+      "start": "2026-12-13T14:00:00+00:00",
+      "rank_gap": 11,
+      "rank_pair": "2 vs 13",
+      "rank_ratio": 6.5,
+      "discount": 0.8,
+      "position_pct": 0.09,
+      "limit_price": 0.62
     }
   ],
   "standings": {
-    "updated": "2026-12-10 03:53",
+    "updated": "2026-12-10 18:59",
     "leagues": {
       "英超": [
         {
