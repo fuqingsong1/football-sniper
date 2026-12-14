@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-14 06:35:55 (北京时间)",
+  "updated": "2026-12-14 18:17:50 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
-  "schedule": [],
+  "schedule": [
+    {
+      "league": "意甲",
+      "title": "Juventus FC vs. AC Monza",
+      "title_zh": "尤文图斯 vs 蒙扎",
+      "team": "Juventus FC",
+      "team_zh": "尤文图斯",
+      "home_zh": "尤文图斯",
+      "away_zh": "蒙扎",
+      "home_logo": "logos/111.png",
+      "away_logo": "logos/4007.png",
+      "team_logo": "logos/111.png",
+      "prob": 0.705,
+      "start": "2026-12-14T19:45:00+00:00",
+      "rank_gap": 7,
+      "rank_pair": "7 vs 14",
+      "rank_ratio": 2.0,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
+    }
+  ],
   "standings": {
-    "updated": "2026-12-13 22:35",
+    "updated": "2026-12-14 10:17",
     "leagues": {
       "英超": [
         {
