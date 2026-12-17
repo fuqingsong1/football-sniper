@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-17 16:58:06 (北京时间)",
+  "updated": "2026-12-17 23:33:30 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
-    {
-      "league": "德甲",
-      "title": "FC Bayern München vs. SV Werder Bremen",
-      "title_zh": "拜仁慕尼黑 vs 云达不莱梅",
-      "team": "FC Bayern München",
-      "team_zh": "拜仁慕尼黑",
-      "home_zh": "拜仁慕尼黑",
-      "away_zh": "云达不莱梅",
-      "home_logo": "logos/132.png",
-      "away_logo": "logos/137.png",
-      "team_logo": "logos/132.png",
-      "prob": 0.735,
-      "start": "2026-12-18T19:30:00+00:00",
-      "rank_gap": 4,
-      "rank_pair": "4 vs 8",
-      "rank_ratio": 2.0,
-      "discount": null,
-      "position_pct": null,
-      "limit_price": null
-    },
     {
       "league": "意甲",
       "title": "US Lecce vs. FC Internazionale Milano",
@@ -63,26 +43,6 @@
       "limit_price": 0.62
     },
     {
-      "league": "英超",
-      "title": "AFC Bournemouth vs. Coventry City FC",
-      "title_zh": "伯恩茅斯 vs 考文垂",
-      "team": "AFC Bournemouth",
-      "team_zh": "伯恩茅斯",
-      "home_zh": "伯恩茅斯",
-      "away_zh": "考文垂",
-      "home_logo": "logos/349.png",
-      "away_logo": "logos/388.png",
-      "team_logo": "logos/349.png",
-      "prob": 0.705,
-      "start": "2026-12-19T15:00:00+00:00",
-      "rank_gap": 5,
-      "rank_pair": "10 vs 15",
-      "rank_ratio": 1.5,
-      "discount": null,
-      "position_pct": null,
-      "limit_price": null
-    },
-    {
       "league": "西甲",
       "title": "FC Barcelona vs. Real Sociedad de Fútbol",
       "title_zh": "巴塞罗那 vs 皇家社会",
@@ -101,10 +61,30 @@
       "discount": 0.9,
       "position_pct": 0.11,
       "limit_price": 0.78
+    },
+    {
+      "league": "英超",
+      "title": "Brighton & Hove Albion FC vs. Ipswich Town FC",
+      "title_zh": "布莱顿 vs 伊普斯维奇",
+      "team": "Brighton & Hove Albion FC",
+      "team_zh": "布莱顿",
+      "home_zh": "布莱顿",
+      "away_zh": "伊普斯维奇",
+      "home_logo": "logos/331.png",
+      "away_logo": "logos/373.png",
+      "team_logo": "logos/331.png",
+      "prob": 0.745,
+      "start": "2026-12-20T14:00:00+00:00",
+      "rank_gap": 15,
+      "rank_pair": "3 vs 18",
+      "rank_ratio": 6.0,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
     }
   ],
   "standings": {
-    "updated": "2026-12-17 08:58",
+    "updated": "2026-12-17 15:33",
     "leagues": {
       "英超": [
         {
