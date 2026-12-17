@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 06:25:26 (北京时间)",
+  "updated": "2026-12-17 10:35:22 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -104,7 +104,7 @@
     }
   ],
   "standings": {
-    "updated": "2026-12-16 22:25",
+    "updated": "2026-12-17 02:35",
     "leagues": {
       "英超": [
         {
