@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-17 23:33:30 (北京时间)",
+  "updated": "2026-12-18 04:03:45 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
+    {
+      "league": "德甲",
+      "title": "FC Bayern München vs. SV Werder Bremen",
+      "title_zh": "拜仁慕尼黑 vs 云达不莱梅",
+      "team": "FC Bayern München",
+      "team_zh": "拜仁慕尼黑",
+      "home_zh": "拜仁慕尼黑",
+      "away_zh": "云达不莱梅",
+      "home_logo": "logos/132.png",
+      "away_logo": "logos/137.png",
+      "team_logo": "logos/132.png",
+      "prob": 0.715,
+      "start": "2026-12-18T19:30:00+00:00",
+      "rank_gap": 4,
+      "rank_pair": "4 vs 8",
+      "rank_ratio": 2.0,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
+    },
     {
       "league": "意甲",
       "title": "US Lecce vs. FC Internazionale Milano",
@@ -81,10 +101,50 @@
       "discount": null,
       "position_pct": null,
       "limit_price": null
+    },
+    {
+      "league": "英超",
+      "title": "Arsenal FC vs. Manchester United FC",
+      "title_zh": "阿森纳 vs 曼联",
+      "team": "Arsenal FC",
+      "team_zh": "阿森纳",
+      "home_zh": "阿森纳",
+      "away_zh": "曼联",
+      "home_logo": "logos/359.png",
+      "away_logo": "logos/360.png",
+      "team_logo": "logos/359.png",
+      "prob": 0.705,
+      "start": "2026-12-20T16:30:00+00:00",
+      "rank_gap": 18,
+      "rank_pair": "1 vs 19",
+      "rank_ratio": 19.0,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
+    },
+    {
+      "league": "西甲",
+      "title": "RC Deportivo A Coruña vs. Real Madrid CF",
+      "title_zh": "拉科鲁尼亚 vs 皇家马德里",
+      "team": "Real Madrid CF",
+      "team_zh": "皇家马德里",
+      "home_zh": "拉科鲁尼亚",
+      "away_zh": "皇家马德里",
+      "home_logo": "logos/90.png",
+      "away_logo": "logos/86.png",
+      "team_logo": "logos/86.png",
+      "prob": 0.795,
+      "start": "2026-12-20T20:00:00+00:00",
+      "rank_gap": 10,
+      "rank_pair": "2 vs 12",
+      "rank_ratio": 6.0,
+      "discount": 0.8,
+      "position_pct": 0.09,
+      "limit_price": 0.63
     }
   ],
   "standings": {
-    "updated": "2026-12-17 15:33",
+    "updated": "2026-12-17 20:03",
     "leagues": {
       "英超": [
         {
