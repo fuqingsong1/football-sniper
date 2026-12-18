@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 03:54:52 (北京时间)",
+  "updated": "2026-12-19 07:12:02 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -93,18 +93,18 @@
       "home_logo": "logos/90.png",
       "away_logo": "logos/86.png",
       "team_logo": "logos/86.png",
-      "prob": 0.795,
+      "prob": 0.805,
       "start": "2026-12-20T20:00:00+00:00",
       "rank_gap": 10,
       "rank_pair": "2 vs 12",
       "rank_ratio": 6.0,
-      "discount": 0.8,
-      "position_pct": 0.09,
-      "limit_price": 0.63
+      "discount": 0.85,
+      "position_pct": 0.1,
+      "limit_price": 0.68
     }
   ],
   "standings": {
-    "updated": "2026-12-18 19:54",
+    "updated": "2026-12-18 23:11",
     "leagues": {
       "英超": [
         {
@@ -482,6 +482,15 @@
         },
         {
           "rank": 2,
+          "team": "拜仁慕尼黑",
+          "pts": 29,
+          "gp": 14,
+          "prev_rank": 1,
+          "score": 1.812,
+          "logo": "logos/132.png"
+        },
+        {
+          "rank": 3,
           "team": "勒沃库森",
           "pts": 28,
           "gp": 13,
@@ -490,22 +499,13 @@
           "logo": "logos/131.png"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "弗赖堡",
           "pts": 27,
           "gp": 13,
           "prev_rank": 7,
           "score": 1.409,
           "logo": "logos/126.png"
-        },
-        {
-          "rank": 4,
-          "team": "拜仁慕尼黑",
-          "pts": 26,
-          "gp": 13,
-          "prev_rank": 1,
-          "score": 1.77,
-          "logo": "logos/132.png"
         },
         {
           "rank": 5,
@@ -538,9 +538,9 @@
           "rank": 8,
           "team": "云达不莱梅",
           "pts": 19,
-          "gp": 13,
+          "gp": 14,
           "prev_rank": 15,
-          "score": 0.981,
+          "score": 0.947,
           "logo": "logos/137.png"
         },
         {
@@ -647,10 +647,10 @@
         {
           "rank": 2,
           "team": "国际米兰",
-          "pts": 34,
-          "gp": 15,
+          "pts": 37,
+          "gp": 16,
           "prev_rank": 1,
-          "score": 1.82,
+          "score": 1.858,
           "logo": "logos/110.png"
         },
         {
@@ -765,9 +765,9 @@
           "rank": 15,
           "team": "莱切",
           "pts": 13,
-          "gp": 15,
+          "gp": 16,
           "prev_rank": 17,
-          "score": 0.733,
+          "score": 0.71,
           "logo": "logos/113.png"
         },
         {
