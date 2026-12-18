@@ -1,47 +1,7 @@
 {
-  "updated": "2026-12-18 23:27:03 (北京时间)",
+  "updated": "2026-12-19 03:54:52 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
-    {
-      "league": "德甲",
-      "title": "FC Bayern München vs. SV Werder Bremen",
-      "title_zh": "拜仁慕尼黑 vs 云达不莱梅",
-      "team": "FC Bayern München",
-      "team_zh": "拜仁慕尼黑",
-      "home_zh": "拜仁慕尼黑",
-      "away_zh": "云达不莱梅",
-      "home_logo": "logos/132.png",
-      "away_logo": "logos/137.png",
-      "team_logo": "logos/132.png",
-      "prob": 0.735,
-      "start": "2026-12-18T19:30:00+00:00",
-      "rank_gap": 4,
-      "rank_pair": "4 vs 8",
-      "rank_ratio": 2.0,
-      "discount": null,
-      "position_pct": null,
-      "limit_price": null
-    },
-    {
-      "league": "意甲",
-      "title": "US Lecce vs. FC Internazionale Milano",
-      "title_zh": "莱切 vs 国际米兰",
-      "team": "FC Internazionale Milano",
-      "team_zh": "国际米兰",
-      "home_zh": "莱切",
-      "away_zh": "国际米兰",
-      "home_logo": "logos/113.png",
-      "away_logo": "logos/110.png",
-      "team_logo": "logos/110.png",
-      "prob": 0.765,
-      "start": "2026-12-18T19:45:00+00:00",
-      "rank_gap": 13,
-      "rank_pair": "2 vs 15",
-      "rank_ratio": 7.5,
-      "discount": 0.8,
-      "position_pct": 0.09,
-      "limit_price": 0.61
-    },
     {
       "league": "英超",
       "title": "Manchester City FC vs. Hull City AFC",
@@ -73,14 +33,14 @@
       "home_logo": "logos/83.png",
       "away_logo": "logos/89.png",
       "team_logo": "logos/83.png",
-      "prob": 0.875,
+      "prob": 0.865,
       "start": "2026-12-19T20:00:00+00:00",
       "rank_gap": 5,
       "rank_pair": "1 vs 6",
       "rank_ratio": 6.0,
       "discount": 0.9,
       "position_pct": 0.11,
-      "limit_price": 0.78
+      "limit_price": 0.77
     },
     {
       "league": "英超",
@@ -113,7 +73,7 @@
       "home_logo": "logos/359.png",
       "away_logo": "logos/360.png",
       "team_logo": "logos/359.png",
-      "prob": 0.705,
+      "prob": 0.715,
       "start": "2026-12-20T16:30:00+00:00",
       "rank_gap": 18,
       "rank_pair": "1 vs 19",
@@ -144,7 +104,7 @@
     }
   ],
   "standings": {
-    "updated": "2026-12-18 15:27",
+    "updated": "2026-12-18 19:54",
     "leagues": {
       "英超": [
         {
@@ -678,10 +638,10 @@
         {
           "rank": 1,
           "team": "拉齐奥",
-          "pts": 39,
-          "gp": 15,
+          "pts": 42,
+          "gp": 16,
           "prev_rank": 9,
-          "score": 1.726,
+          "score": 1.767,
           "logo": "logos/112.png"
         },
         {
@@ -724,9 +684,9 @@
           "rank": 6,
           "team": "弗罗西诺内",
           "pts": 27,
-          "gp": 15,
+          "gp": 16,
           "prev_rank": null,
-          "score": 1.2,
+          "score": 1.161,
           "logo": "logos/4057.png"
         },
         {
