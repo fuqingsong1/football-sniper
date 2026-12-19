@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 10:22:59 (北京时间)",
+  "updated": "2026-12-19 16:11:50 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -13,14 +13,14 @@
       "home_logo": "logos/382.png",
       "away_logo": "logos/306.png",
       "team_logo": "logos/382.png",
-      "prob": 0.785,
+      "prob": 0.795,
       "start": "2026-12-19T15:00:00+00:00",
       "rank_gap": 5,
       "rank_pair": "2 vs 7",
       "rank_ratio": 3.5,
       "discount": 0.8,
       "position_pct": 0.09,
-      "limit_price": 0.62
+      "limit_price": 0.63
     },
     {
       "league": "西甲",
@@ -33,14 +33,14 @@
       "home_logo": "logos/83.png",
       "away_logo": "logos/89.png",
       "team_logo": "logos/83.png",
-      "prob": 0.865,
+      "prob": 0.855,
       "start": "2026-12-19T20:00:00+00:00",
       "rank_gap": 5,
       "rank_pair": "1 vs 6",
       "rank_ratio": 6.0,
       "discount": 0.9,
       "position_pct": 0.11,
-      "limit_price": 0.77
+      "limit_price": 0.76
     },
     {
       "league": "英超",
@@ -73,7 +73,7 @@
       "home_logo": "logos/359.png",
       "away_logo": "logos/360.png",
       "team_logo": "logos/359.png",
-      "prob": 0.715,
+      "prob": 0.705,
       "start": "2026-12-20T16:30:00+00:00",
       "rank_gap": 18,
       "rank_pair": "1 vs 19",
@@ -104,7 +104,7 @@
     }
   ],
   "standings": {
-    "updated": "2026-12-19 02:22",
+    "updated": "2026-12-19 08:11",
     "leagues": {
       "英超": [
         {
