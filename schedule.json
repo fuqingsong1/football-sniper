@@ -1,30 +1,9 @@
 {
-  "updated": "2026-12-21 03:40:02 (北京时间)",
+  "updated": "2026-12-21 06:54:46 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
-  "schedule": [
-    {
-      "league": "西甲",
-      "title": "RC Deportivo A Coruña vs. Real Madrid CF",
-      "title_zh": "拉科鲁尼亚 vs 皇家马德里",
-      "team": "Real Madrid CF",
-      "team_zh": "皇家马德里",
-      "home_zh": "拉科鲁尼亚",
-      "away_zh": "皇家马德里",
-      "home_logo": "logos/90.png",
-      "away_logo": "logos/86.png",
-      "team_logo": "logos/86.png",
-      "prob": 0.825,
-      "start": "2026-12-20T20:00:00+00:00",
-      "rank_gap": 11,
-      "rank_pair": "2 vs 13",
-      "rank_ratio": 6.5,
-      "discount": 0.85,
-      "position_pct": 0.1,
-      "limit_price": 0.7
-    }
-  ],
+  "schedule": [],
   "standings": {
-    "updated": "2026-12-20 19:39",
+    "updated": "2026-12-20 22:54",
     "leagues": {
       "英超": [
         {
@@ -221,10 +200,10 @@
         {
           "rank": 2,
           "team": "皇家马德里",
-          "pts": 40,
-          "gp": 17,
+          "pts": 43,
+          "gp": 18,
           "prev_rank": 2,
-          "score": 1.887,
+          "score": 1.92,
           "logo": "logos/86.png"
         },
         {
@@ -319,21 +298,21 @@
         },
         {
           "rank": 13,
-          "team": "拉科鲁尼亚",
-          "pts": 19,
-          "gp": 16,
-          "prev_rank": null,
-          "score": 0.903,
-          "logo": "logos/90.png"
-        },
-        {
-          "rank": 14,
           "team": "奥萨苏纳",
           "pts": 19,
           "gp": 17,
           "prev_rank": 18,
           "score": 0.905,
           "logo": "logos/97.png"
+        },
+        {
+          "rank": 14,
+          "team": "拉科鲁尼亚",
+          "pts": 19,
+          "gp": 17,
+          "prev_rank": null,
+          "score": 0.875,
+          "logo": "logos/90.png"
         },
         {
           "rank": 15,
@@ -529,10 +508,10 @@
         {
           "rank": 16,
           "team": "沙尔克04",
-          "pts": 10,
-          "gp": 13,
+          "pts": 13,
+          "gp": 14,
           "prev_rank": null,
-          "score": 0.679,
+          "score": 0.759,
           "logo": "logos/133.png"
         },
         {
@@ -548,9 +527,9 @@
           "rank": 18,
           "team": "门兴",
           "pts": 6,
-          "gp": 13,
+          "gp": 14,
           "prev_rank": 12,
-          "score": 0.574,
+          "score": 0.554,
           "logo": "logos/268.png"
         }
       ],
@@ -630,19 +609,19 @@
         {
           "rank": 9,
           "team": "亚特兰大",
-          "pts": 22,
-          "gp": 15,
+          "pts": 23,
+          "gp": 16,
           "prev_rank": 7,
-          "score": 1.199,
+          "score": 1.193,
           "logo": "logos/105.png"
         },
         {
           "rank": 10,
           "team": "那不勒斯",
-          "pts": 20,
-          "gp": 15,
+          "pts": 21,
+          "gp": 16,
           "prev_rank": 2,
-          "score": 1.267,
+          "score": 1.258,
           "logo": "logos/114.png"
         },
         {
