@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-20 18:57:22 (北京时间)",
+  "updated": "2026-12-20 23:55:00 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
-    {
-      "league": "英超",
-      "title": "Brighton & Hove Albion FC vs. Ipswich Town FC",
-      "title_zh": "布莱顿 vs 伊普斯维奇",
-      "team": "Brighton & Hove Albion FC",
-      "team_zh": "布莱顿",
-      "home_zh": "布莱顿",
-      "away_zh": "伊普斯维奇",
-      "home_logo": "logos/331.png",
-      "away_logo": "logos/373.png",
-      "team_logo": "logos/331.png",
-      "prob": 0.755,
-      "start": "2026-12-20T14:00:00+00:00",
-      "rank_gap": 14,
-      "rank_pair": "4 vs 18",
-      "rank_ratio": 4.5,
-      "discount": 0.8,
-      "position_pct": 0.09,
-      "limit_price": 0.6
-    },
     {
       "league": "英超",
       "title": "Arsenal FC vs. Manchester United FC",
@@ -53,18 +33,18 @@
       "home_logo": "logos/90.png",
       "away_logo": "logos/86.png",
       "team_logo": "logos/86.png",
-      "prob": 0.815,
+      "prob": 0.825,
       "start": "2026-12-20T20:00:00+00:00",
-      "rank_gap": 10,
-      "rank_pair": "2 vs 12",
-      "rank_ratio": 6.0,
+      "rank_gap": 11,
+      "rank_pair": "2 vs 13",
+      "rank_ratio": 6.5,
       "discount": 0.85,
       "position_pct": 0.1,
-      "limit_price": 0.69
+      "limit_price": 0.7
     }
   ],
   "standings": {
-    "updated": "2026-12-20 10:57",
+    "updated": "2026-12-20 15:54",
     "leagues": {
       "英超": [
         {
@@ -332,6 +312,15 @@
         },
         {
           "rank": 10,
+          "team": "巴列卡诺",
+          "pts": 21,
+          "gp": 17,
+          "prev_rank": 8,
+          "score": 1.026,
+          "logo": "logos/101.png"
+        },
+        {
+          "rank": 11,
           "team": "西班牙人",
           "pts": 21,
           "gp": 17,
@@ -340,7 +329,7 @@
           "logo": "logos/88.png"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "team": "桑坦德竞技",
           "pts": 21,
           "gp": 17,
@@ -349,7 +338,7 @@
           "logo": "logos/87.png"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "拉科鲁尼亚",
           "pts": 19,
           "gp": 16,
@@ -358,22 +347,13 @@
           "logo": "logos/90.png"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "奥萨苏纳",
           "pts": 19,
           "gp": 17,
           "prev_rank": 18,
           "score": 0.905,
           "logo": "logos/97.png"
-        },
-        {
-          "rank": 14,
-          "team": "巴列卡诺",
-          "pts": 18,
-          "gp": 16,
-          "prev_rank": 8,
-          "score": 0.963,
-          "logo": "logos/101.png"
         },
         {
           "rank": 15,
@@ -424,9 +404,9 @@
           "rank": 20,
           "team": "马拉加",
           "pts": 5,
-          "gp": 16,
+          "gp": 17,
           "prev_rank": null,
-          "score": 0.452,
+          "score": 0.438,
           "logo": "logos/99.png"
         }
       ],
@@ -660,21 +640,21 @@
         },
         {
           "rank": 8,
+          "team": "博洛尼亚",
+          "pts": 25,
+          "gp": 16,
+          "prev_rank": 8,
+          "score": 1.234,
+          "logo": "logos/107.png"
+        },
+        {
+          "rank": 9,
           "team": "亚特兰大",
           "pts": 22,
           "gp": 15,
           "prev_rank": 7,
           "score": 1.199,
           "logo": "logos/105.png"
-        },
-        {
-          "rank": 9,
-          "team": "博洛尼亚",
-          "pts": 22,
-          "gp": 15,
-          "prev_rank": 8,
-          "score": 1.175,
-          "logo": "logos/107.png"
         },
         {
           "rank": 10,
@@ -743,9 +723,9 @@
           "rank": 17,
           "team": "佛罗伦萨",
           "pts": 12,
-          "gp": 15,
+          "gp": 16,
           "prev_rank": 15,
-          "score": 0.732,
+          "score": 0.708,
           "logo": "logos/109.png"
         },
         {
