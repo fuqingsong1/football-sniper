@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22 01:28:43 (北京时间)",
+  "updated": "2026-12-22 07:44:29 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [],
   "standings": {
-    "updated": "2026-12-21 17:28",
+    "updated": "2026-12-21 23:44",
     "leagues": {
       "英超": [
         {
@@ -53,6 +53,15 @@
         },
         {
           "rank": 6,
+          "team": "阿斯顿维拉",
+          "pts": 25,
+          "gp": 16,
+          "prev_rank": 4,
+          "score": 1.303,
+          "logo": "logos/362.png"
+        },
+        {
+          "rank": 7,
           "team": "布伦特福德",
           "pts": 25,
           "gp": 16,
@@ -61,7 +70,7 @@
           "logo": "logos/337.png"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "纽卡斯尔",
           "pts": 25,
           "gp": 16,
@@ -70,22 +79,13 @@
           "logo": "logos/361.png"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "赫尔城",
           "pts": 24,
           "gp": 16,
           "prev_rank": null,
           "score": 1.065,
           "logo": "logos/306.png"
-        },
-        {
-          "rank": 9,
-          "team": "切尔西",
-          "pts": 23,
-          "gp": 15,
-          "prev_rank": 10,
-          "score": 1.177,
-          "logo": "logos/363.png"
         },
         {
           "rank": 10,
@@ -98,12 +98,12 @@
         },
         {
           "rank": 11,
-          "team": "阿斯顿维拉",
-          "pts": 22,
-          "gp": 15,
-          "prev_rank": 4,
-          "score": 1.246,
-          "logo": "logos/362.png"
+          "team": "切尔西",
+          "pts": 23,
+          "gp": 16,
+          "prev_rank": 10,
+          "score": 1.139,
+          "logo": "logos/363.png"
         },
         {
           "rank": 12,
@@ -219,9 +219,9 @@
           "rank": 4,
           "team": "皇家贝蒂斯",
           "pts": 31,
-          "gp": 16,
+          "gp": 17,
           "prev_rank": 5,
-          "score": 1.458,
+          "score": 1.413,
           "logo": "logos/244.png"
         },
         {
@@ -244,21 +244,21 @@
         },
         {
           "rank": 7,
+          "team": "毕尔巴鄂竞技",
+          "pts": 27,
+          "gp": 17,
+          "prev_rank": 12,
+          "score": 1.177,
+          "logo": "logos/93.png"
+        },
+        {
+          "rank": 8,
           "team": "皇家社会",
           "pts": 25,
           "gp": 18,
           "prev_rank": 11,
           "score": 1.088,
           "logo": "logos/89.png"
-        },
-        {
-          "rank": 8,
-          "team": "毕尔巴鄂竞技",
-          "pts": 24,
-          "gp": 16,
-          "prev_rank": 12,
-          "score": 1.118,
-          "logo": "logos/93.png"
         },
         {
           "rank": 9,
