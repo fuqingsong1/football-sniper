@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27 02:29:22 (北京时间)",
+  "updated": "2026-12-27 06:14:41 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [],
   "standings": {
-    "updated": "2026-12-26 18:29",
+    "updated": "2026-12-26 22:14",
     "leagues": {
       "英超": [
         {
@@ -17,6 +17,15 @@
         },
         {
           "rank": 2,
+          "team": "曼城",
+          "pts": 34,
+          "gp": 17,
+          "prev_rank": 2,
+          "score": 1.64,
+          "logo": "logos/382.png"
+        },
+        {
+          "rank": 3,
           "team": "布莱顿",
           "pts": 33,
           "gp": 17,
@@ -25,21 +34,12 @@
           "logo": "logos/331.png"
         },
         {
-          "rank": 3,
-          "team": "曼城",
-          "pts": 31,
-          "gp": 16,
-          "prev_rank": 2,
-          "score": 1.596,
-          "logo": "logos/382.png"
-        },
-        {
           "rank": 4,
           "team": "利物浦",
-          "pts": 29,
-          "gp": 16,
+          "pts": 30,
+          "gp": 17,
           "prev_rank": 5,
-          "score": 1.394,
+          "score": 1.382,
           "logo": "logos/364.png"
         },
         {
@@ -73,18 +73,18 @@
           "rank": 8,
           "team": "纽卡斯尔",
           "pts": 25,
-          "gp": 16,
+          "gp": 17,
           "prev_rank": 13,
-          "score": 1.181,
+          "score": 1.144,
           "logo": "logos/361.png"
         },
         {
           "rank": 9,
           "team": "赫尔城",
-          "pts": 24,
-          "gp": 16,
+          "pts": 25,
+          "gp": 17,
           "prev_rank": null,
-          "score": 1.065,
+          "score": 1.062,
           "logo": "logos/306.png"
         },
         {
