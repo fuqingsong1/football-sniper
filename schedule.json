@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26 21:50:14 (北京时间)",
+  "updated": "2026-12-27 02:29:22 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [],
   "standings": {
-    "updated": "2026-12-26 13:50",
+    "updated": "2026-12-26 18:29",
     "leagues": {
       "英超": [
         {
@@ -17,21 +17,21 @@
         },
         {
           "rank": 2,
+          "team": "布莱顿",
+          "pts": 33,
+          "gp": 17,
+          "prev_rank": 9,
+          "score": 1.424,
+          "logo": "logos/331.png"
+        },
+        {
+          "rank": 3,
           "team": "曼城",
           "pts": 31,
           "gp": 16,
           "prev_rank": 2,
           "score": 1.596,
           "logo": "logos/382.png"
-        },
-        {
-          "rank": 3,
-          "team": "布莱顿",
-          "pts": 30,
-          "gp": 16,
-          "prev_rank": 9,
-          "score": 1.373,
-          "logo": "logos/331.png"
         },
         {
           "rank": 4,
@@ -44,29 +44,29 @@
         },
         {
           "rank": 5,
-          "team": "利兹联",
-          "pts": 27,
-          "gp": 16,
-          "prev_rank": 14,
-          "score": 1.23,
-          "logo": "logos/357.png"
+          "team": "阿斯顿维拉",
+          "pts": 28,
+          "gp": 17,
+          "prev_rank": 4,
+          "score": 1.356,
+          "logo": "logos/362.png"
         },
         {
           "rank": 6,
-          "team": "阿斯顿维拉",
-          "pts": 25,
-          "gp": 16,
-          "prev_rank": 4,
-          "score": 1.303,
-          "logo": "logos/362.png"
+          "team": "利兹联",
+          "pts": 27,
+          "gp": 17,
+          "prev_rank": 14,
+          "score": 1.192,
+          "logo": "logos/357.png"
         },
         {
           "rank": 7,
           "team": "布伦特福德",
-          "pts": 25,
-          "gp": 16,
+          "pts": 26,
+          "gp": 17,
           "prev_rank": 8,
-          "score": 1.211,
+          "score": 1.205,
           "logo": "logos/337.png"
         },
         {
@@ -89,15 +89,6 @@
         },
         {
           "rank": 10,
-          "team": "伯恩茅斯",
-          "pts": 23,
-          "gp": 16,
-          "prev_rank": 6,
-          "score": 1.177,
-          "logo": "logos/349.png"
-        },
-        {
-          "rank": 11,
           "team": "切尔西",
           "pts": 23,
           "gp": 16,
@@ -106,25 +97,25 @@
           "logo": "logos/363.png"
         },
         {
+          "rank": 11,
+          "team": "伯恩茅斯",
+          "pts": 23,
+          "gp": 17,
+          "prev_rank": 6,
+          "score": 1.141,
+          "logo": "logos/349.png"
+        },
+        {
           "rank": 12,
           "team": "热刺",
-          "pts": 20,
-          "gp": 16,
+          "pts": 23,
+          "gp": 17,
           "prev_rank": 17,
-          "score": 0.958,
+          "score": 1.022,
           "logo": "logos/367.png"
         },
         {
           "rank": 13,
-          "team": "埃弗顿",
-          "pts": 18,
-          "gp": 16,
-          "prev_rank": 12,
-          "score": 0.955,
-          "logo": "logos/368.png"
-        },
-        {
-          "rank": 14,
           "team": "诺丁汉森林",
           "pts": 18,
           "gp": 16,
@@ -133,7 +124,25 @@
           "logo": "logos/393.png"
         },
         {
+          "rank": 14,
+          "team": "埃弗顿",
+          "pts": 18,
+          "gp": 17,
+          "prev_rank": 12,
+          "score": 0.925,
+          "logo": "logos/368.png"
+        },
+        {
           "rank": 15,
+          "team": "桑德兰",
+          "pts": 17,
+          "gp": 17,
+          "prev_rank": 7,
+          "score": 0.931,
+          "logo": "logos/366.png"
+        },
+        {
+          "rank": 16,
           "team": "考文垂",
           "pts": 16,
           "gp": 16,
@@ -142,40 +151,31 @@
           "logo": "logos/388.png"
         },
         {
-          "rank": 16,
-          "team": "桑德兰",
-          "pts": 14,
-          "gp": 16,
-          "prev_rank": 7,
-          "score": 0.864,
-          "logo": "logos/366.png"
-        },
-        {
           "rank": 17,
           "team": "富勒姆",
           "pts": 13,
-          "gp": 16,
+          "gp": 17,
           "prev_rank": 11,
-          "score": 0.817,
+          "score": 0.791,
           "logo": "logos/370.png"
         },
         {
           "rank": 18,
+          "team": "伊普斯维奇",
+          "pts": 13,
+          "gp": 17,
+          "prev_rank": null,
+          "score": 0.688,
+          "logo": "logos/373.png"
+        },
+        {
+          "rank": 19,
           "team": "水晶宫",
           "pts": 12,
           "gp": 16,
           "prev_rank": 15,
           "score": 0.731,
           "logo": "logos/384.png"
-        },
-        {
-          "rank": 19,
-          "team": "伊普斯维奇",
-          "pts": 12,
-          "gp": 16,
-          "prev_rank": null,
-          "score": 0.677,
-          "logo": "logos/373.png"
         },
         {
           "rank": 20,
