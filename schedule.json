@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-27 06:14:41 (北京时间)",
+  "updated": "2026-12-27 09:43:11 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
-  "schedule": [],
+  "schedule": [
+    {
+      "league": "英超",
+      "title": "Crystal Palace FC vs. Arsenal FC",
+      "title_zh": "水晶宫 vs 阿森纳",
+      "team": "Arsenal FC",
+      "team_zh": "阿森纳",
+      "home_zh": "水晶宫",
+      "away_zh": "阿森纳",
+      "home_logo": "logos/384.png",
+      "away_logo": "logos/359.png",
+      "team_logo": "logos/359.png",
+      "prob": 0.705,
+      "start": "2026-12-27T19:00:00+00:00",
+      "rank_gap": 18,
+      "rank_pair": "1 vs 19",
+      "rank_ratio": 19.0,
+      "discount": null,
+      "position_pct": null,
+      "limit_price": null
+    }
+  ],
   "standings": {
-    "updated": "2026-12-26 22:14",
+    "updated": "2026-12-27 01:43",
     "leagues": {
       "英超": [
         {
