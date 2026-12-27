@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-28 03:14:59 (北京时间)",
+  "updated": "2026-12-28 07:00:14 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [],
   "standings": {
-    "updated": "2026-12-27 19:14",
+    "updated": "2026-12-27 23:00",
     "leagues": {
       "英超": [
         {
           "rank": 1,
           "team": "阿森纳",
-          "pts": 37,
-          "gp": 16,
+          "pts": 38,
+          "gp": 17,
           "prev_rank": 1,
-          "score": 1.843,
+          "score": 1.817,
           "logo": "logos/359.png"
         },
         {
@@ -170,21 +170,21 @@
         },
         {
           "rank": 19,
+          "team": "水晶宫",
+          "pts": 13,
+          "gp": 17,
+          "prev_rank": 15,
+          "score": 0.739,
+          "logo": "logos/384.png"
+        },
+        {
+          "rank": 20,
           "team": "伊普斯维奇",
           "pts": 13,
           "gp": 17,
           "prev_rank": null,
           "score": 0.688,
           "logo": "logos/373.png"
-        },
-        {
-          "rank": 20,
-          "team": "水晶宫",
-          "pts": 12,
-          "gp": 16,
-          "prev_rank": 15,
-          "score": 0.731,
-          "logo": "logos/384.png"
         }
       ],
       "西甲": [
