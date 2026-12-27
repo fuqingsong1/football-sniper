@@ -1,30 +1,9 @@
 {
-  "updated": "2026-12-27 22:53:32 (北京时间)",
+  "updated": "2026-12-28 03:14:59 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
-  "schedule": [
-    {
-      "league": "英超",
-      "title": "Crystal Palace FC vs. Arsenal FC",
-      "title_zh": "水晶宫 vs 阿森纳",
-      "team": "Arsenal FC",
-      "team_zh": "阿森纳",
-      "home_zh": "水晶宫",
-      "away_zh": "阿森纳",
-      "home_logo": "logos/384.png",
-      "away_logo": "logos/359.png",
-      "team_logo": "logos/359.png",
-      "prob": 0.705,
-      "start": "2026-12-27T19:00:00+00:00",
-      "rank_gap": 18,
-      "rank_pair": "1 vs 19",
-      "rank_ratio": 19.0,
-      "discount": null,
-      "position_pct": null,
-      "limit_price": null
-    }
-  ],
+  "schedule": [],
   "standings": {
-    "updated": "2026-12-27 14:53",
+    "updated": "2026-12-27 19:14",
     "leagues": {
       "英超": [
         {
@@ -92,6 +71,15 @@
         },
         {
           "rank": 8,
+          "team": "切尔西",
+          "pts": 26,
+          "gp": 17,
+          "prev_rank": 10,
+          "score": 1.197,
+          "logo": "logos/363.png"
+        },
+        {
+          "rank": 9,
           "team": "纽卡斯尔",
           "pts": 25,
           "gp": 17,
@@ -100,22 +88,13 @@
           "logo": "logos/361.png"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "赫尔城",
           "pts": 25,
           "gp": 17,
           "prev_rank": null,
           "score": 1.062,
           "logo": "logos/306.png"
-        },
-        {
-          "rank": 10,
-          "team": "切尔西",
-          "pts": 23,
-          "gp": 16,
-          "prev_rank": 10,
-          "score": 1.139,
-          "logo": "logos/363.png"
         },
         {
           "rank": 11,
@@ -137,21 +116,21 @@
         },
         {
           "rank": 13,
-          "team": "诺丁汉森林",
-          "pts": 18,
-          "gp": 16,
-          "prev_rank": 16,
-          "score": 0.917,
-          "logo": "logos/393.png"
-        },
-        {
-          "rank": 14,
           "team": "埃弗顿",
           "pts": 18,
           "gp": 17,
           "prev_rank": 12,
           "score": 0.925,
           "logo": "logos/368.png"
+        },
+        {
+          "rank": 14,
+          "team": "诺丁汉森林",
+          "pts": 18,
+          "gp": 17,
+          "prev_rank": 16,
+          "score": 0.888,
+          "logo": "logos/393.png"
         },
         {
           "rank": 15,
@@ -166,13 +145,22 @@
           "rank": 16,
           "team": "考文垂",
           "pts": 16,
-          "gp": 16,
+          "gp": 17,
           "prev_rank": null,
-          "score": 0.806,
+          "score": 0.781,
           "logo": "logos/388.png"
         },
         {
           "rank": 17,
+          "team": "曼联",
+          "pts": 14,
+          "gp": 17,
+          "prev_rank": 3,
+          "score": 0.963,
+          "logo": "logos/360.png"
+        },
+        {
+          "rank": 18,
           "team": "富勒姆",
           "pts": 13,
           "gp": 17,
@@ -181,7 +169,7 @@
           "logo": "logos/370.png"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "team": "伊普斯维奇",
           "pts": 13,
           "gp": 17,
@@ -190,22 +178,13 @@
           "logo": "logos/373.png"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "team": "水晶宫",
           "pts": 12,
           "gp": 16,
           "prev_rank": 15,
           "score": 0.731,
           "logo": "logos/384.png"
-        },
-        {
-          "rank": 20,
-          "team": "曼联",
-          "pts": 11,
-          "gp": 16,
-          "prev_rank": 3,
-          "score": 0.897,
-          "logo": "logos/360.png"
         }
       ],
       "西甲": [
