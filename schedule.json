@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 02:21:22 (北京时间)",
+  "updated": "2027-01-02 07:54:14 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -144,7 +144,7 @@
     }
   ],
   "standings": {
-    "updated": "2027-01-01 18:21",
+    "updated": "2027-01-01 23:54",
     "leagues": {
       "英超": [
         {
@@ -186,10 +186,10 @@
         {
           "rank": 5,
           "team": "利兹联",
-          "pts": 30,
-          "gp": 18,
+          "pts": 33,
+          "gp": 19,
           "prev_rank": 14,
-          "score": 1.246,
+          "score": 1.298,
           "logo": "logos/357.png"
         },
         {
@@ -257,21 +257,21 @@
         },
         {
           "rank": 13,
-          "team": "埃弗顿",
-          "pts": 19,
-          "gp": 18,
-          "prev_rank": 12,
-          "score": 0.927,
-          "logo": "logos/368.png"
-        },
-        {
-          "rank": 14,
           "team": "诺丁汉森林",
           "pts": 19,
           "gp": 18,
           "prev_rank": 16,
           "score": 0.892,
           "logo": "logos/393.png"
+        },
+        {
+          "rank": 14,
+          "team": "埃弗顿",
+          "pts": 19,
+          "gp": 19,
+          "prev_rank": 12,
+          "score": 0.9,
+          "logo": "logos/368.png"
         },
         {
           "rank": 15,
