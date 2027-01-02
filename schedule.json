@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 11:45:40 (北京时间)",
+  "updated": "2027-01-02 18:55:42 (北京时间)",
   "source": "GitHub Actions 自动更新（Polymarket（公开数据））",
   "schedule": [
     {
@@ -53,14 +53,14 @@
       "home_logo": "logos/83.png",
       "away_logo": "logos/83.png",
       "team_logo": "logos/83.png",
-      "prob": 0.845,
+      "prob": 0.825,
       "start": "2027-01-02T20:00:00+00:00",
       "rank_gap": 0,
       "rank_pair": "1 vs 1",
       "rank_ratio": 1.0,
       "discount": 0.85,
       "position_pct": 0.1,
-      "limit_price": 0.71
+      "limit_price": 0.7
     },
     {
       "league": "意甲",
@@ -144,7 +144,7 @@
     }
   ],
   "standings": {
-    "updated": "2027-01-02 03:45",
+    "updated": "2027-01-02 10:55",
     "leagues": {
       "英超": [
         {
